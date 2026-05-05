@@ -1,0 +1,38 @@
+
+body {
+  margin:0;
+  display:flex;
+  font-family: Arial;
+  background:#f1f5f9;
+}
+.sidebar {
+  width:260px;
+  background:#0f172a;
+  color:white;
+  padding:20px;
+  height:100vh;
+}
+.section a {
+  display:block;
+  color:#cbd5f5;
+  margin:5px 0;
+  text-decoration:none;
+}
+.section { display:none; }
+
+.content {
+  flex:1;
+  padding:20px;
+}
+.card {
+  margin:10px;
+  border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+.dark {
+  background:#020617;
+  color:white;
+}
+.dark .content {
+  background:#020617;
+}
