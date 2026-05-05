@@ -1,0 +1,21 @@
+
+[
+  {
+    "title": "Smart Scan",
+    "desc": "Exadata storage offloading",
+    "category": "exadata",
+    "link": "labs/exadata/smart-scan.html"
+  },
+  {
+    "title": "VCN Basics",
+    "desc": "OCI networking fundamentals",
+    "category": "oci",
+    "link": "labs/oci/vcn.html"
+  },
+  {
+    "title": "SQL Tuning",
+    "desc": "Optimize SQL queries",
+    "category": "db",
+    "link": "labs/db/sql-tuning.html"
+  }
+]
